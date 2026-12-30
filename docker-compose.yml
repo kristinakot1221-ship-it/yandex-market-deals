@@ -1,0 +1,5 @@
+services:
+  market-deals:
+    build: .
+    env_file: .env
+    restart: unless-stopped
